@@ -1,0 +1,8 @@
+ifneq (
+	$(wildcard $(CURDIR)/finance),
+	)
+	include $(CURDIR)/finance/Makefile
+	include $(CURDIR)/reporting/Makefile
+	include $(CURDIR)/utils/Makefile
+	include $(CURDIR)/data/io/Makefile
+endif
